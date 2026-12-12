@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+*.local
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.ogg
+*.flac
+.DS_Store
